@@ -1,0 +1,60 @@
+.leonorachata{
+    display: grid;
+    grid-template-areas:
+        "cara cara braco"
+        "perna corpo braco"
+        "perna pe pe";
+    grid-template-rows: 400px 350px 400px;
+    grid-template-columns: 500px auto;
+}
+
+.cara{
+    background-color: bisque;
+    grid-area: cara;
+}
+
+.corpo{
+    background-color: brown;
+    grid-area: corpo;
+}
+
+.braco{
+    background-color: burlywood;
+    grid-area: braco;
+}
+
+.perna{
+    background-color: cadetblue;
+    grid-area: perna;
+}
+
+.pe{
+    background-color: chocolate;
+    grid-area: pe;
+}
+
+@media only screen and (max-width: 850px){
+    .leonorachata{
+        display: grid;
+        grid-template-areas:
+            "cara cara"
+            "braco perna"
+            "corpo corpo"
+            "pe pe";
+        grid-template-rows: 400px 350px 400px;
+        grid-template-columns: 500px auto;
+    }
+}
+
+@media only screen and (max-width: 450px){
+    .leonorachata{
+        display: grid;
+        grid-template-areas:
+            "cara braco"
+            "perna perna"
+            "corpo pe";
+        grid-template-rows: 400px 350px 400px;
+        grid-template-columns: 500px auto;
+    }
+}
+
